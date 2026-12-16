@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fruit Slice | Enhanced Arcade Game</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="game-shell">
+    <header class="topbar">
+      <div><h1>🍉 Fruit Slice</h1><p class="subtitle">Enhanced arcade challenge</p></div>
+      <div class="stats" aria-live="polite">
+        <div class="stat">Score <strong id="score">0</strong></div>
+        <div class="stat">Misses <strong id="misses">0 / 5</strong></div>
+        <div class="stat">Time <strong id="time">60s</strong></div>
+      </div>
+    </header>
+    <div class="toolbar">
+      <span class="status" id="status" role="status">Ready</span>
+      <div class="actions">
+        <button id="pauseButton" class="secondary" type="button" disabled>Pause</button>
+        <button id="restartButton" class="secondary" type="button" disabled>Restart</button>
+        <button id="muteButton" class="secondary" type="button" aria-pressed="false">🔊 Sound On</button>
+      </div>
+    </div>
+    <section class="game-area" aria-label="Fruit slicing play area">
+      <canvas id="gameCanvas" aria-label="Hold the mouse button and drag across fruit. Avoid black bombs."></canvas>
+      <div class="combo-notice" id="comboNotice" aria-live="polite"></div>
+      <div class="overlay" id="overlay">
+        <div class="panel">
+          <h2 id="overlayTitle">Ready to slice?</h2>
+          <p id="overlayMessage">Drag across flying fruits to score. Slice several in one swipe for a combo. Avoid the black bombs!</p>
+          <button id="startButton" type="button">Start Game</button>
+        </div>
+      </div>
+    </section>
+    <footer class="footer">
+      <p><strong>How to play:</strong> Click Start Game, then <strong>hold the left mouse button</strong> and drag through fruits. Each fruit earns 10 points; a swipe with 2+ fruits earns combo points. <strong>Avoid black bombs!</strong></p>
+      <p class="tip">60 seconds • 5 missed fruits ends the round • Space: pause/resume • R: restart • M: mute/unmute. No progress is saved.</p>
+    </footer>
+  </main>
+</body>
+</html>
